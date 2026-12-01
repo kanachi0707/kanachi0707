@@ -152,3 +152,76 @@ revealItems.forEach((item, index) => {
   item.style.setProperty("--delay", `${index * 0.08}s`);
   observer.observe(item);
 });
+
+for (const tablist of document.querySelectorAll('.discography-tabs')) {
+  const discography = tablist.closest('.discography');
+  const newestFirst = (a, b) => (b.dataset.releaseDate || '').localeCompare(a.dataset.releaseDate || '');
+  for (const grid of discography.querySelectorAll('[role="tabpanel"]:not(#panel-all) .music-grid')) {
+    grid.replaceChildren(...[...grid.children].sort(newestFirst));
+  }
+  const allReleases = discography.querySelector('[data-all-releases]');
+  if (allReleases) {
+    const releases = [...discography.querySelectorAll('[role="tabpanel"]:not(#panel-all) .mini-card')];
+    releases.sort(newestFirst);
+    allReleases.replaceChildren(...releases.map(card => card.cloneNode(true)));
+    const moreButton = discography.querySelector('[data-show-more]');
+    const cards = [...allReleases.children];
+    const mobile = window.matchMedia('(max-width:700px)');
+    let visibleRows = 3;
+    const updateVisible = () => {
+      const limit = visibleRows * (mobile.matches ? 2 : 4);
+      cards.forEach((card, index) => { card.hidden = index >= limit; });
+      moreButton.hidden = limit >= cards.length;
+    };
+    moreButton.addEventListener('click', () => {
+      const firstNew = cards.find(card => card.hidden);
+      visibleRows += 3;
+      updateVisible();
+      if (firstNew) {
+        const link = firstNew.querySelector('a');
+        if (link) link.focus({ preventScroll: true });
+      }
+    });
+    mobile.addEventListener('change', updateVisible);
+    updateVisible();
+  }
+  const tabs = [...tablist.querySelectorAll('[role="tab"]')];
+  const activate = (tab) => {
+    for (const item of tabs) {
+      const selected = item === tab;
+      item.setAttribute('aria-selected', String(selected));
+      item.tabIndex = selected ? 0 : -1;
+      document.getElementById(item.getAttribute('aria-controls')).hidden = !selected;
+    }
+  };
+  tabs.forEach((tab, index) => {
+    tab.addEventListener('click', () => activate(tab));
+    tab.addEventListener('keydown', (event) => {
+      let next;
+      if (event.key === 'ArrowRight') next = tabs[(index + 1) % tabs.length];
+      if (event.key === 'ArrowLeft') next = tabs[(index + tabs.length - 1) % tabs.length];
+      if (event.key === 'Home') next = tabs[0];
+      if (event.key === 'End') next = tabs[tabs.length - 1];
+      if (!next) return;
+      event.preventDefault();
+      activate(next);
+      next.focus();
+    });
+  });
+}
+
+const videoPanel = document.getElementById('panel-mv');
+if (videoPanel) {
+  const filters = [...videoPanel.querySelectorAll('[data-video-filter]')];
+  const cards = [...videoPanel.querySelectorAll('.mini-card')];
+  filters.forEach(button => {
+    button.addEventListener('click', () => {
+      filters.forEach(filter => filter.setAttribute('aria-pressed', String(filter === button)));
+      const selected = button.dataset.videoFilter;
+      cards.forEach(card => {
+        const label = card.querySelector('.meta-line').textContent.trim().toUpperCase();
+        card.hidden = selected !== 'all' && label !== (selected === 'music' ? 'MUSIC VIDEO' : 'LYRIC VIDEO');
+      });
+    });
+  });
+}

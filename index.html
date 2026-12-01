@@ -191,53 +191,349 @@
               <p>音楽リリースやMV、サウンドの世界観をお届けするYouTubeチャンネルです。</p>
               <div class="spotlight-actions">
                 <a class="button button--solid button--youtube" href="https://www.youtube.com/@kanachisound" target="_blank" rel="noreferrer">YouTube</a>
-                <a class="button button--ghost button--brown" href="https://www.youtube.com/playlist?list=OLAK5uy_mONM-53iprDmlLLhr1kN8z2uVm4M3Mjqo" target="_blank" rel="noreferrer">New Album "Dreamin' Glory"</a>
                 <a class="button button--ghost button--spotify" href="https://open.spotify.com/intl-ja/artist/4AO9dqFH0HBw1gTDDOHeIQ" target="_blank" rel="noreferrer">Spotify</a>
                 <a class="button button--ghost button--apple" href="https://music.apple.com/us/artist/kanachi/1346171225" target="_blank" rel="noreferrer">Apple Music</a>
               </div>
             </div>
-            <a class="spotlight-card__visual spotlight-card__visual--music" href="https://www.youtube.com/playlist?list=OLAK5uy_mONM-53iprDmlLLhr1kN8z2uVm4M3Mjqo" target="_blank" rel="noreferrer">
-              <img class="spotlight-card__image spotlight-card__image--music" src="https://i.ytimg.com/vi/_BJZ_tHwANk/hqdefault.jpg" alt="Dreamin' Glory ジャケット画像">
-            </a>
           </article>
-          <div class="music-grid">
-            <article class="mini-card mini-card--media">
-              <a class="mini-card__visual mini-card__visual--wide" href="https://www.youtube.com/watch?v=ZVjtgr-U0no" target="_blank" rel="noreferrer">
-                <img class="mini-card__image" src="./image/nanairo-single-thumbnail.png" alt="七色セレブレーション サムネイル" width="1280" height="720">
-              </a>
-              <div class="mini-card__body">
-                <p class="meta-line">New Single</p>
-                <h3>七色セレブレーション</h3>
+          <section class="discography" aria-labelledby="discography-title">
+            <h3 id="discography-title">Discography</h3>
+            <div class="discography-tabs" role="tablist" aria-label="作品の種類">
+              <button id="tab-all" type="button" role="tab" aria-selected="true" aria-controls="panel-all" tabindex="0">ALL</button>
+              <button id="tab-album" type="button" role="tab" aria-selected="false" aria-controls="panel-album" tabindex="-1">Album</button>
+              <button id="tab-ep" type="button" role="tab" aria-selected="false" aria-controls="panel-ep" tabindex="-1">EP</button>
+              <button id="tab-mv" type="button" role="tab" aria-selected="false" aria-controls="panel-mv" tabindex="-1">Video</button>
+              <button id="tab-live" type="button" role="tab" aria-selected="false" aria-controls="panel-live" tabindex="-1">Live</button>
+              <button id="tab-bgm" type="button" role="tab" aria-selected="false" aria-controls="panel-bgm" tabindex="-1">BGM</button>
+            </div>
+            <div id="panel-all" role="tabpanel" aria-labelledby="tab-all" tabindex="0">
+              <div id="all-releases" class="music-grid" data-all-releases></div>
+              <button class="discography-more" type="button" data-show-more aria-controls="all-releases" hidden>Show more</button>
+            </div>
+            <div id="panel-mv" role="tabpanel" aria-labelledby="tab-mv" tabindex="0" hidden>
+              <div class="video-filters" role="group" aria-label="動画の種類">
+                <button type="button" data-video-filter="all" aria-pressed="true" aria-controls="video-releases">ALL</button>
+                <button type="button" data-video-filter="music" aria-pressed="false" aria-controls="video-releases">Music Video</button>
+                <button type="button" data-video-filter="lyric" aria-pressed="false" aria-controls="video-releases">Lyric Video</button>
               </div>
+          <div id="video-releases" class="music-grid">
+            <article class="mini-card mini-card--media" data-release-date="2026-03-11">
+              <a class="mini-card__visual mini-card__visual--wide" href="https://youtu.be/F5A6zFvgOoQ" target="_blank" rel="noreferrer">
+                <img class="mini-card__image" src="./image/memento-mori-strings-lyric-thumbnail.jpg" alt="Memento Mori (Strings Arrange) リリックビデオ サムネイル" width="1280" height="720" loading="lazy">
+              </a>
+              <div class="mini-card__body"><p class="meta-line">LYRIC VIDEO</p><h3>Memento Mori (Strings Arrange)</h3></div>
             </article>
-            <article class="mini-card mini-card--media">
+            <article class="mini-card mini-card--media" data-release-date="2026-04-01">
+              <a class="mini-card__visual mini-card__visual--wide" href="https://youtu.be/UaSh1jJ71oQ" target="_blank" rel="noreferrer">
+                <img class="mini-card__image" src="./image/uso-lyric-thumbnail.png" alt="ウソ リリックビデオ サムネイル" width="1920" height="1080" loading="lazy">
+              </a>
+              <div class="mini-card__body"><p class="meta-line">LYRIC VIDEO</p><h3>ウソ</h3></div>
+            </article>
+            <article class="mini-card mini-card--media" data-release-date="2026-04-12">
+              <a class="mini-card__visual mini-card__visual--wide" href="https://youtu.be/u4XcCRgMyYk" target="_blank" rel="noreferrer">
+                <img class="mini-card__image" src="./image/sugar-beat-remix-lyric-thumbnail.jpg" alt="Sugar Beat (Glitch of Love Remix) リリックビデオ サムネイル" width="1280" height="720" loading="lazy">
+              </a>
+              <div class="mini-card__body"><p class="meta-line">LYRIC VIDEO</p><h3>Sugar Beat (Glitch of Love Remix)</h3></div>
+            </article>
+            <article class="mini-card mini-card--media" data-release-date="2026-07-20">
+              <a class="mini-card__visual mini-card__visual--wide" href="https://youtu.be/1dD-2201XsU" target="_blank" rel="noreferrer">
+                <img class="mini-card__image" src="./image/omajinai-mv-thumbnail.jpg" alt="おまじない Music Video サムネイル" width="1920" height="1080" loading="lazy">
+              </a>
+              <div class="mini-card__body"><p class="meta-line">MUSIC VIDEO</p><h3>おまじない</h3></div>
+            </article>
+            <article class="mini-card mini-card--media" data-release-date="2026-08-08">
+              <a class="mini-card__visual mini-card__visual--wide" href="https://youtu.be/XJ2z0IblVCQ" target="_blank" rel="noreferrer">
+                <img class="mini-card__image" src="./image/matteru-mv-thumbnail.png" alt="まってる Music Video サムネイル" width="1920" height="1080" loading="lazy">
+              </a>
+              <div class="mini-card__body"><p class="meta-line">MUSIC VIDEO</p><h3>まってる</h3></div>
+            </article>
+            <article class="mini-card mini-card--media" data-release-date="2026-11-08">
+              <a class="mini-card__visual mini-card__visual--wide" href="https://youtu.be/FxJGTIFSbSc" target="_blank" rel="noreferrer">
+                <img class="mini-card__image" src="https://i.ytimg.com/vi/FxJGTIFSbSc/hqdefault.jpg" alt="Summer goes (Jazz in the Sea Remix) リリックビデオ サムネイル" loading="lazy">
+              </a>
+              <div class="mini-card__body"><p class="meta-line">LYRIC VIDEO</p><h3>Summer goes (Jazz in the Sea Remix)</h3></div>
+            </article>
+            <article class="mini-card mini-card--media" data-release-date="2026-11-26">
+              <a class="mini-card__visual mini-card__visual--wide" href="https://youtu.be/AI35j1M-UOs" target="_blank" rel="noreferrer">
+                <img class="mini-card__image" src="./image/dear-tomorrow-mv.jpg" alt="Dear Tomorrow Music Video サムネイル" width="1280" height="720" loading="lazy">
+              </a>
+              <div class="mini-card__body"><p class="meta-line">Music Video</p><h3>Dear Tomorrow</h3></div>
+            </article>
+            <article class="mini-card mini-card--media" data-release-date="2026-09-13">
               <a class="mini-card__visual mini-card__visual--wide mini-card__visual--mv" href="https://youtu.be/BQljMYZu7lo?si=3wu6fCwqy8eM8LvH" target="_blank" rel="noreferrer">
                 <img class="mini-card__image" src="./image/merry-go-round-mv.png" alt="Merry-Go-Round Music Video サムネイル">
               </a>
               <div class="mini-card__body">
-                <p class="meta-line">New MV</p>
+                <p class="meta-line">MUSIC VIDEO</p>
                 <h3>Merry-Go-Round</h3>
               </div>
             </article>
-            <article class="mini-card mini-card--media">
-              <a class="mini-card__visual mini-card__visual--wide" href="https://youtu.be/Od-59EYXxC4?si=PfNXP2oKNekyYmBG" target="_blank" rel="noreferrer">
-                <img class="mini-card__image" src="./image/kanachi-jazz-party.png" alt="kanachi Jazz PARTY 13528A1 サムネイル" loading="lazy">
+            <article class="mini-card mini-card--media" data-release-date="2026-05-20">
+              <a class="mini-card__visual mini-card__visual--wide" href="https://www.youtube.com/watch?v=ZVjtgr-U0no" target="_blank" rel="noreferrer">
+                <img class="mini-card__image" src="./image/nanairo-single-thumbnail.png" alt="七色セレブレーション サムネイル" width="1280" height="720">
               </a>
               <div class="mini-card__body">
-                <p class="meta-line">Recommend 1</p>
-                <h3>kanachi Jazz PARTY 13528A1</h3>
+                <p class="meta-line">MUSIC VIDEO</p>
+                <h3>七色セレブレーション</h3>
               </div>
             </article>
-            <article class="mini-card mini-card--media">
+
+
+          </div>
+            </div>
+            <div id="panel-album" role="tabpanel" aria-labelledby="tab-album" tabindex="0" hidden>
+              <div class="music-grid">
+                <article class="mini-card mini-card--media" data-release-date="2025-11-11">
+                  <a class="mini-card__visual" href="https://www.youtube.com/playlist?list=OLAK5uy_kmqbd_JqaEh96M8vpYcwLrLbSP6JXySYQ" target="_blank" rel="noreferrer">
+                    <img class="mini-card__image" src="./image/orbital-world-novus-jacket.png" alt="ORBITAL WORLD :novus アルバムジャケット" width="800" height="800" loading="lazy">
+                  </a>
+                  <div class="mini-card__body">
+                    <p class="meta-line">Album</p><h3>ORBITAL WORLD :novus</h3>
+                    <div class="release-links" aria-label="ORBITAL WORLD :novus 配信サービス">
+                      <a href="https://www.youtube.com/playlist?list=OLAK5uy_kmqbd_JqaEh96M8vpYcwLrLbSP6JXySYQ" target="_blank" rel="noreferrer">YouTube</a>
+                      <a href="https://open.spotify.com/intl-ja/album/1VgTUBALt2Y3izZz5v8nrY" target="_blank" rel="noreferrer">Spotify</a>
+                      <a href="https://music.apple.com/us/album/orbital-world-novus/1853696621?uo=4" target="_blank" rel="noreferrer">Apple Music</a>
+                    </div>
+                  </div>
+                </article>
+                <article class="mini-card mini-card--media" data-release-date="2025-04-10">
+                  <a class="mini-card__visual" href="https://www.youtube.com/playlist?list=OLAK5uy_mgYqL0la5oGR6412CHZ_uAvya2QwzjN0Q" target="_blank" rel="noreferrer">
+                    <img class="mini-card__image" src="./image/rebirthday-jacket.png" alt="Re:Birthday アルバムジャケット" width="3000" height="3000" loading="lazy">
+                  </a>
+                  <div class="mini-card__body">
+                    <p class="meta-line">Album</p><h3>Re:Birthday</h3>
+                    <div class="release-links" aria-label="Re:Birthday 配信サービス">
+                      <a href="https://www.youtube.com/playlist?list=OLAK5uy_mgYqL0la5oGR6412CHZ_uAvya2QwzjN0Q" target="_blank" rel="noreferrer">YouTube</a>
+                      <a href="https://open.spotify.com/intl-ja/album/6txwDpwh0ta58nedUae70Z" target="_blank" rel="noreferrer">Spotify</a>
+                      <a href="https://music.apple.com/us/album/re-birthday/1807915287" target="_blank" rel="noreferrer">Apple Music</a>
+                    </div>
+                  </div>
+                </article>
+                <article class="mini-card mini-card--media" data-release-date="2026-07-03">
+                  <a class="mini-card__visual" href="https://youtube.com/playlist?list=OLAK5uy_mdt-PhlFI5BuB_JcRE_DLUFM_HTI3Z3vY&amp;si=YQ4ewRJ_PyJLchar" target="_blank" rel="noreferrer">
+                    <img class="mini-card__image" src="./image/elpis-jacket.png" alt="ELPIS アルバムジャケット" loading="lazy">
+                  </a>
+                  <div class="mini-card__body">
+                    <p class="meta-line">Album</p><h3>ELPIS</h3>
+                    <div class="release-links" aria-label="ELPIS 配信サービス">
+                      <a href="https://youtube.com/playlist?list=OLAK5uy_mdt-PhlFI5BuB_JcRE_DLUFM_HTI3Z3vY&amp;si=YQ4ewRJ_PyJLchar" target="_blank" rel="noreferrer">YouTube</a>
+                      <a href="https://open.spotify.com/album/3nr5utfYTv3r8eyUXKISZo" target="_blank" rel="noreferrer">Spotify</a>
+                      <a href="https://music.apple.com/us/album/elpis/6787333283?uo=4" target="_blank" rel="noreferrer">Apple Music</a>
+                    </div>
+                  </div>
+                </article>
+                <article class="mini-card mini-card--media" data-release-date="2025-12-20">
+                  <a class="mini-card__visual" href="https://www.youtube.com/playlist?list=OLAK5uy_mONM-53iprDmlLLhr1kN8z2uVm4M3Mjqo" target="_blank" rel="noreferrer">
+                    <img class="mini-card__image" src="./image/dreamin-glory-jacket.png" alt="Dreamin' Glory ジャケット画像" loading="lazy">
+                  </a>
+                  <div class="mini-card__body">
+                    <p class="meta-line">Album</p><h3>Dreamin' Glory</h3>
+                    <div class="release-links" aria-label="Dreamin' Glory 配信サービス">
+                      <a href="https://www.youtube.com/playlist?list=OLAK5uy_mONM-53iprDmlLLhr1kN8z2uVm4M3Mjqo" target="_blank" rel="noreferrer">YouTube</a>
+                      <a href="https://open.spotify.com/intl-ja/album/7Hk69DFIValCCOJozJifjQ" target="_blank" rel="noreferrer">Spotify</a>
+                      <a href="https://music.apple.com/us/album/dreamin-glory/1863092642" target="_blank" rel="noreferrer">Apple Music</a>
+                    </div>
+                  </div>
+                </article>
+              </div>
+            </div>
+            <div id="panel-ep" role="tabpanel" aria-labelledby="tab-ep" tabindex="0" hidden>
+              <div class="music-grid">
+                <article class="mini-card mini-card--media" data-release-date="2026-05-18">
+                  <a class="mini-card__visual" href="https://www.youtube.com/playlist?list=OLAK5uy_mTSPiQv3BUeNs021oyuz0O8AUv33nfyvk" target="_blank" rel="noreferrer">
+                    <img class="mini-card__image" src="./image/nanairo-ep-jacket.png" alt="七色セレブレーション EP ジャケット画像" width="800" height="800" loading="lazy">
+                  </a>
+                  <div class="mini-card__body">
+                    <p class="meta-line">EP</p><h3>七色セレブレーション</h3>
+                    <div class="release-links" aria-label="七色セレブレーション EP 配信サービス">
+                      <a href="https://www.youtube.com/playlist?list=OLAK5uy_mTSPiQv3BUeNs021oyuz0O8AUv33nfyvk" target="_blank" rel="noreferrer">YouTube</a>
+                      <a href="https://open.spotify.com/intl-ja/album/0XAJiYAiMQB1D3zrB1KtBj" target="_blank" rel="noreferrer">Spotify</a>
+                      <a href="https://music.apple.com/us/album/%E4%B8%83%E8%89%B2%E3%82%BB%E3%83%AC%E3%83%96%E3%83%AC%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3-single/6773230634?uo=4" target="_blank" rel="noreferrer">Apple Music</a>
+                    </div>
+                  </div>
+                </article>
+                <article class="mini-card mini-card--media" data-release-date="2026-04-26">
+                  <a class="mini-card__visual" href="https://www.youtube.com/playlist?list=OLAK5uy_k7rozWIEWT5vjFdsxwoCxKIZ44rKdKBeg" target="_blank" rel="noreferrer">
+                    <img class="mini-card__image" src="./image/kyoseigata-anti-jacket.png" alt="虚勢型アンチ症候群 EP ジャケット画像" width="800" height="800" loading="lazy">
+                  </a>
+                  <div class="mini-card__body">
+                    <p class="meta-line">EP</p><h3>虚勢型アンチ症候群</h3>
+                    <div class="release-links" aria-label="虚勢型アンチ症候群 配信サービス">
+                      <a href="https://www.youtube.com/playlist?list=OLAK5uy_k7rozWIEWT5vjFdsxwoCxKIZ44rKdKBeg" target="_blank" rel="noreferrer">YouTube</a>
+                      <a href="https://open.spotify.com/intl-ja/album/57OURcNyg6m2H1Ci6DJbQd" target="_blank" rel="noreferrer">Spotify</a>
+                      <a href="https://music.apple.com/us/album/%E8%99%9A%E5%8B%A2%E5%9E%8B%E3%82%A2%E3%83%B3%E3%83%81%E7%97%87%E5%80%99%E7%BE%A4-ep/1895903478?uo=4" target="_blank" rel="noreferrer">Apple Music</a>
+                    </div>
+                  </div>
+                </article>
+                <article class="mini-card mini-card--media" data-release-date="2026-04-12">
+                  <a class="mini-card__visual" href="https://www.youtube.com/playlist?list=OLAK5uy_l7D01YjaR5vlDFYwT7CKowZJFr3gnia2E" target="_blank" rel="noreferrer">
+                    <img class="mini-card__image" src="./image/sugar-beat-remix-jacket.png" alt="Sugar Beat (Glitch of Love Remix) EP ジャケット画像" width="800" height="800" loading="lazy">
+                  </a>
+                  <div class="mini-card__body">
+                    <p class="meta-line">EP</p><h3>Sugar Beat (Glitch of Love Remix)</h3>
+                    <div class="release-links" aria-label="Sugar Beat (Glitch of Love Remix) 配信サービス">
+                      <a href="https://www.youtube.com/playlist?list=OLAK5uy_l7D01YjaR5vlDFYwT7CKowZJFr3gnia2E" target="_blank" rel="noreferrer">YouTube</a>
+                      <a href="https://open.spotify.com/intl-ja/album/2YFaqwfKLN1GCHpsdqB47y" target="_blank" rel="noreferrer">Spotify</a>
+                      <a href="https://music.apple.com/us/album/sugar-beat-glitch-of-love-remix-single/1893327108?uo=4" target="_blank" rel="noreferrer">Apple Music</a>
+                    </div>
+                  </div>
+                </article>
+                <article class="mini-card mini-card--media" data-release-date="2026-03-31">
+                  <a class="mini-card__visual" href="https://www.youtube.com/playlist?list=OLAK5uy_nhEeYaEYv8QaaPAt8Pyvdy05GMXbrokGA" target="_blank" rel="noreferrer">
+                    <img class="mini-card__image" src="./image/uso-jacket.png" alt="ウソ EP ジャケット画像" width="800" height="800" loading="lazy">
+                  </a>
+                  <div class="mini-card__body">
+                    <p class="meta-line">EP</p><h3>ウソ</h3>
+                    <div class="release-links" aria-label="ウソ 配信サービス">
+                      <a href="https://www.youtube.com/playlist?list=OLAK5uy_nhEeYaEYv8QaaPAt8Pyvdy05GMXbrokGA" target="_blank" rel="noreferrer">YouTube</a>
+                      <a href="https://open.spotify.com/intl-ja/album/5yTzo5wFsIFT6KUaEkzUhL" target="_blank" rel="noreferrer">Spotify</a>
+                      <a href="https://music.apple.com/us/album/%E3%82%A6%E3%82%BD-single/1890452752" target="_blank" rel="noreferrer">Apple Music</a>
+                    </div>
+                  </div>
+                </article>
+                <article class="mini-card mini-card--media" data-release-date="2026-03-22">
+                  <a class="mini-card__visual" href="https://www.youtube.com/playlist?list=OLAK5uy_m0yyBo7Il87jM1xYkCvQnCPSOHRSQIgew" target="_blank" rel="noreferrer">
+                    <img class="mini-card__image" src="./image/coelacanth-jacket.png" alt="シーラカンス EP ジャケット画像" width="800" height="800" loading="lazy">
+                  </a>
+                  <div class="mini-card__body">
+                    <p class="meta-line">EP</p><h3>シーラカンス</h3>
+                    <div class="release-links" aria-label="シーラカンス 配信サービス">
+                      <a href="https://www.youtube.com/playlist?list=OLAK5uy_m0yyBo7Il87jM1xYkCvQnCPSOHRSQIgew" target="_blank" rel="noreferrer">YouTube</a>
+                      <a href="https://open.spotify.com/intl-ja/album/1kBgtxHwC3fobamrLZah5B" target="_blank" rel="noreferrer">Spotify</a>
+                      <a href="https://music.apple.com/us/album/%E3%82%B7%E3%83%BC%E3%83%A9%E3%82%AB%E3%83%B3%E3%82%B9-single/1887381532?uo=4" target="_blank" rel="noreferrer">Apple Music</a>
+                    </div>
+                  </div>
+                </article>
+                <article class="mini-card mini-card--media" data-release-date="2026-03-11">
+                  <a class="mini-card__visual" href="https://www.youtube.com/playlist?list=OLAK5uy_mbkZ2WNQIfCsFR-GroiMt29PhNmGHmN1k" target="_blank" rel="noreferrer">
+                    <img class="mini-card__image" src="./image/memento-mori-strings-jacket.png" alt="Memento Mori (Strings Arrange) EP ジャケット画像" width="800" height="800" loading="lazy">
+                  </a>
+                  <div class="mini-card__body">
+                    <p class="meta-line">EP</p><h3>Memento Mori (Strings Arrange)</h3>
+                    <div class="release-links" aria-label="Memento Mori (Strings Arrange) 配信サービス">
+                      <a href="https://www.youtube.com/playlist?list=OLAK5uy_mbkZ2WNQIfCsFR-GroiMt29PhNmGHmN1k" target="_blank" rel="noreferrer">YouTube</a>
+                      <a href="https://open.spotify.com/intl-ja/album/3JcMl6Qcq0J8gQqDmAoCqt" target="_blank" rel="noreferrer">Spotify</a>
+                      <a href="https://music.apple.com/us/album/memento-mori-strings-arrange-single/1884288011?uo=4" target="_blank" rel="noreferrer">Apple Music</a>
+                    </div>
+                  </div>
+                </article>
+                <article class="mini-card mini-card--media" data-release-date="2026-01-26">
+                  <a class="mini-card__visual" href="https://www.youtube.com/playlist?list=OLAK5uy_l95ZTxCYz1nUAjTZ1IAkcJdQuZUFIdA8w" target="_blank" rel="noreferrer">
+                    <img class="mini-card__image" src="./image/nebulatic-formula-jacket.png" alt="Nebulatic Formula EP ジャケット画像" width="800" height="800" loading="lazy">
+                  </a>
+                  <div class="mini-card__body">
+                    <p class="meta-line">EP</p><h3>Nebulatic Formula</h3>
+                    <div class="release-links" aria-label="Nebulatic Formula 配信サービス">
+                      <a href="https://www.youtube.com/playlist?list=OLAK5uy_l95ZTxCYz1nUAjTZ1IAkcJdQuZUFIdA8w" target="_blank" rel="noreferrer">YouTube</a>
+                      <a href="https://open.spotify.com/intl-ja/album/4XZPSrtlU9qw1E0yPuZSEn" target="_blank" rel="noreferrer">Spotify</a>
+                      <a href="https://music.apple.com/us/album/nebulatic-formula-single/1872817654?uo=4" target="_blank" rel="noreferrer">Apple Music</a>
+                    </div>
+                  </div>
+                </article>
+                <article class="mini-card mini-card--media" data-release-date="2025-12-10">
+                  <a class="mini-card__visual" href="https://www.youtube.com/playlist?list=OLAK5uy_kvHfjvzV2YrEXAbkTiAa_oFD3GIxuGIQ4" target="_blank" rel="noreferrer">
+                    <img class="mini-card__image" src="./image/forgiveness-jacket.png" alt="Forgiveness EP ジャケット画像" width="800" height="800" loading="lazy">
+                  </a>
+                  <div class="mini-card__body">
+                    <p class="meta-line">EP</p><h3>Forgiveness</h3>
+                    <div class="release-links" aria-label="Forgiveness 配信サービス">
+                      <a href="https://www.youtube.com/playlist?list=OLAK5uy_kvHfjvzV2YrEXAbkTiAa_oFD3GIxuGIQ4" target="_blank" rel="noreferrer">YouTube</a>
+                      <a href="https://open.spotify.com/album/4oKi9BRAA96RmvZfJJcTJM" target="_blank" rel="noreferrer">Spotify</a>
+                      <a href="https://music.apple.com/us/album/forgiveness-single/1860339718?uo=4" target="_blank" rel="noreferrer">Apple Music</a>
+                    </div>
+                  </div>
+                </article>
+                <article class="mini-card mini-card--media" data-release-date="2025-11-29">
+                  <a class="mini-card__visual" href="https://www.youtube.com/playlist?list=OLAK5uy_n7osIyKVnY9mdNgwff4fXTuxeRR1YFgw0" target="_blank" rel="noreferrer">
+                    <img class="mini-card__image" src="./image/ohayou-jacket.png" alt="おはよう EP ジャケット画像" width="800" height="800" loading="lazy">
+                  </a>
+                  <div class="mini-card__body">
+                    <p class="meta-line">EP</p><h3>おはよう</h3>
+                    <div class="release-links" aria-label="おはよう 配信サービス">
+                      <a href="https://www.youtube.com/playlist?list=OLAK5uy_n7osIyKVnY9mdNgwff4fXTuxeRR1YFgw0" target="_blank" rel="noreferrer">YouTube</a>
+                      <a href="https://open.spotify.com/intl-ja/album/62p64SXiL9ozj7I5L4orYG" target="_blank" rel="noreferrer">Spotify</a>
+                      <a href="https://music.apple.com/us/album/%E3%81%8A%E3%81%AF%E3%82%88%E3%81%86-single/1857270988?uo=4" target="_blank" rel="noreferrer">Apple Music</a>
+                    </div>
+                  </div>
+                </article>
+                <article class="mini-card mini-card--media" data-release-date="2025-10-12">
+                  <a class="mini-card__visual" href="https://www.youtube.com/playlist?list=OLAK5uy_kJRM2u_nYAGUrObkPnbJHME7uTP7aC2v0" target="_blank" rel="noreferrer">
+                    <img class="mini-card__image" src="./image/its-showtime-jacket.png" alt="It's Showtime EP ジャケット画像" width="800" height="800" loading="lazy">
+                  </a>
+                  <div class="mini-card__body">
+                    <p class="meta-line">EP</p><h3>It's Showtime</h3>
+                    <div class="release-links" aria-label="It's Showtime 配信サービス">
+                      <a href="https://www.youtube.com/playlist?list=OLAK5uy_kJRM2u_nYAGUrObkPnbJHME7uTP7aC2v0" target="_blank" rel="noreferrer">YouTube</a>
+                      <a href="https://open.spotify.com/intl-ja/album/2srwnS3uNTYfLCYsQmAPwP" target="_blank" rel="noreferrer">Spotify</a>
+                      <a href="https://music.apple.com/us/album/its-showtime-single/1845995172?uo=4" target="_blank" rel="noreferrer">Apple Music</a>
+                    </div>
+                  </div>
+                </article>
+                <article class="mini-card mini-card--media" data-release-date="2025-09-11">
+                  <a class="mini-card__visual" href="https://www.youtube.com/playlist?list=OLAK5uy_kOMPNSVt6y9qKAmrA0-inGqo5d3KECaB4" target="_blank" rel="noreferrer">
+                    <img class="mini-card__image" src="./image/ramune-jacket.png" alt="ラムネ EP ジャケット画像" width="800" height="800" loading="lazy">
+                  </a>
+                  <div class="mini-card__body">
+                    <p class="meta-line">EP</p><h3>ラムネ</h3>
+                    <div class="release-links" aria-label="ラムネ 配信サービス">
+                      <a href="https://www.youtube.com/playlist?list=OLAK5uy_kOMPNSVt6y9qKAmrA0-inGqo5d3KECaB4" target="_blank" rel="noreferrer">YouTube</a>
+                      <a href="https://open.spotify.com/intl-ja/album/0wMTqJhDdkbTN0r600vyNc" target="_blank" rel="noreferrer">Spotify</a>
+                      <a href="https://music.apple.com/us/album/%E3%83%A9%E3%83%A0%E3%83%8D-single/1839693459?uo=4" target="_blank" rel="noreferrer">Apple Music</a>
+                    </div>
+                  </div>
+                </article>
+<article class="mini-card mini-card--media" data-release-date="2026-02-24">
               <a class="mini-card__visual" href="https://www.youtube.com/watch?v=WN7avp5xdLE&amp;list=OLAK5uy_mSwegW7PwsdAsZ01VCBwgesSqKFGflDHw" target="_blank" rel="noreferrer">
                 <img class="mini-card__image" src="./image/superstar-jacket.png" alt="SUPERSTAR ジャケット画像" loading="lazy">
               </a>
               <div class="mini-card__body">
-                <p class="meta-line">Recommend 2</p>
+                <p class="meta-line">EP</p>
                 <h3>SUPERSTAR</h3>
               </div>
             </article>
-          </div>
+                <article class="mini-card mini-card--media" data-release-date="2026-11-25">
+                  <a class="mini-card__visual" href="https://youtube.com/playlist?list=OLAK5uy_my5uJHGypp-TQ9YEzj1vze17CpK6_4bP4&amp;si=XGLqZ0Ja0uG_OM5s" target="_blank" rel="noreferrer">
+                    <img class="mini-card__image" src="./image/dear-tomorrow-jacket.png" alt="Dear Tomorrow EP ジャケット画像" loading="lazy">
+                  </a>
+                  <div class="mini-card__body">
+                    <p class="meta-line">EP</p><h3>Dear Tomorrow</h3>
+                    <div class="release-links" aria-label="Dear Tomorrow 配信サービス">
+                      <a href="https://youtube.com/playlist?list=OLAK5uy_my5uJHGypp-TQ9YEzj1vze17CpK6_4bP4&amp;si=XGLqZ0Ja0uG_OM5s" target="_blank" rel="noreferrer">YouTube</a>
+                      <a href="https://open.spotify.com/intl-ja/album/12LvITectZbLcA7OpUUgZh?si=Yc-7pA1bTx2Z_4F-tcmAwQ" target="_blank" rel="noreferrer">Spotify</a>
+                      <a href="https://music.apple.com/jp/song/dear-tomorrow/6839207690" target="_blank" rel="noreferrer">Apple Music</a>
+                    </div>
+                  </div>
+                </article>
+              </div>
+            </div>
+            <div id="panel-live" role="tabpanel" aria-labelledby="tab-live" tabindex="0" hidden>
+              <div class="music-grid"><article class="mini-card mini-card--media" data-release-date="2026-10-25">
+              <a class="mini-card__visual mini-card__visual--wide" href="https://youtu.be/Od-59EYXxC4?si=PfNXP2oKNekyYmBG" target="_blank" rel="noreferrer">
+                <img class="mini-card__image" src="./image/kanachi-jazz-party.png" alt="kanachi Jazz PARTY 13528A1 サムネイル" loading="lazy">
+              </a>
+              <div class="mini-card__body">
+                <p class="meta-line">Live</p>
+                <h3>kanachi Jazz PARTY 13528A1</h3>
+              </div>
+            </article></div>
+            </div>
+            <div id="panel-bgm" role="tabpanel" aria-labelledby="tab-bgm" tabindex="0" hidden>
+              <div class="music-grid">
+                <article class="mini-card mini-card--media" data-release-date="2026-08-23">
+                  <a class="mini-card__visual mini-card__visual--wide" href="https://youtu.be/QJwpRYVT7XM" target="_blank" rel="noreferrer">
+                    <img class="mini-card__image" src="./image/summer-night-lofi-thumbnail.jpg" alt="Summer Day Lofi / 夏の日、蝉の声と風鈴と サムネイル" width="1280" height="720" loading="lazy">
+                  </a>
+                  <div class="mini-card__body"><p class="meta-line">BGM</p><h3>Summer Day Lofi / 夏の日、蝉の声と風鈴と</h3></div>
+                </article>
+                <article class="mini-card mini-card--media" data-release-date="2026-08-29">
+                  <a class="mini-card__visual mini-card__visual--wide" href="https://youtu.be/u5EIEpOKNDI" target="_blank" rel="noreferrer">
+                    <img class="mini-card__image" src="./image/summer-night-lofi-night-thumbnail.jpg" alt="Summer Night Lofi / 夏の夜、静かな寝息と虫の声 サムネイル" width="1280" height="720" loading="lazy">
+                  </a>
+                  <div class="mini-card__body"><p class="meta-line">BGM</p><h3>Summer Night Lofi / 夏の夜、静かな寝息と虫の声</h3></div>
+                </article>
+              </div>
+            </div>
+          </section>
         </div>
       </section>
 
