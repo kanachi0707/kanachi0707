@@ -168,3 +168,9 @@
 .collection-page .release-artwork-pending { aspect-ratio:1; display:grid; place-items:center; align-self:start; background:#ebe6df; padding:24px; text-align:center; }
 .release-artwork-pending span { font-family:'Cormorant Garamond',Georgia,serif; font-size:clamp(20px,2.2vw,30px); line-height:1.2; overflow-wrap:anywhere; }
 .video-filters { width:100%; margin:25px auto 0; border-bottom:0; }
+.label-entry { display:grid; grid-template-columns:1fr auto auto; align-items:center; gap:24px; border-top:1px solid var(--line); border-bottom:1px solid var(--line); padding:27px 0; color:var(--ink); text-decoration:none; }
+.label-entry__name { font-family:'Cormorant Garamond',Georgia,serif; font-size:32px; font-weight:400; }
+.label-entry__descriptor { font-size:9px; letter-spacing:1.2px; color:var(--muted); }
+.label-entry__arrow { font-size:20px; transition:transform .25s; }
+.label-entry:hover .label-entry__arrow { transform:translate(3px,-3px); }
+@media(max-width:650px) { .label-entry {grid-template-columns:1fr auto;gap:8px 15px;} .label-entry__name {font-size:28px;} .label-entry__descriptor {grid-column:1;grid-row:2;} .label-entry__arrow {grid-column:2;grid-row:1 / 3;} }
