@@ -1,7 +1,7 @@
 ﻿window.__INSTAGRAM_LATEST_POST__ = {
     "url":  "https://www.instagram.com/p/DcunOjShNk8/",
     "caption":  "#GoodMorningKanachi \n\n逃げよう\n心が悲鳴をあげたなら、今すぐ\n\nWalk away.\nIf your heart is screaming, leave now.",
-    "updatedAt":  "2026-12-14T13:14:14+09:00",
+    "updatedAt":  "2026-12-15T13:15:01+09:00",
     "fallbackUrl":  "https://www.instagram.com/p/DVM3FVxErTp/",
     "source":  "fallback",
     "status":  "fallback",
