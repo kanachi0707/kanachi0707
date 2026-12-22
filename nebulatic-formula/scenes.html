@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>シーン集 ｜ Nebulatic Formula (ELPIS mix) ｜ 公式設定集 — kanachi</title>
+<meta name="description" content="kanachi『Nebulatic Formula (ELPIS mix)』の公式設定集。鷹と彗星の交差、車のケーブルの離脱、多言語の歌詞など、12の場面をコマ送りと解説でたどる。">
+<link rel="stylesheet" href="archive.css">
+<link rel="stylesheet" href="scenes.css"></head>
+<body>
+<svg style="position:absolute;width:0;height:0" aria-hidden="true"><defs>
+<symbol id="wings" viewBox="0 0 88 52"><path d="M44 22 1 3l31 21-18-6 24 16 6 15 6-15 24-16-18 6L87 3 44 22Z" fill="none" stroke="currentColor" stroke-width="1.6"/><path fill="currentColor" d="M44 28 16 11l24 20 4 13 4-13 24-20zM44 0l3 10-3 9-3-9z"/></symbol>
+<symbol id="plus" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></symbol>
+<symbol id="minus" viewBox="0 0 24 24"><path d="M4 12h16"/></symbol>
+<symbol id="home" viewBox="0 0 24 24"><path d="M4 10a8.2 8.2 0 1 1 1 7M4 4v6h6"/></symbol>
+<symbol id="expand" viewBox="0 0 24 24"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></symbol>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M2 12h19m-7-7 7 7-7 7"/></symbol>
+<symbol id="next" viewBox="0 0 24 24"><path d="m8 3 9 9-9 9"/></symbol>
+<symbol id="drag" viewBox="0 0 28 24"><path d="M12 15c-6-.2-10-2.1-10-5s5.5-5 12-5 12 2 12 5-4 4.4-8 4.9M8 11l4 4-4 4"/></symbol>
+<symbol id="play" viewBox="0 0 24 24"><path d="m7 4 13 8-13 8z"/></symbol>
+<symbol id="pause" viewBox="0 0 24 24"><path d="M8 5v14M16 5v14"/></symbol>
+</defs></svg>
+<header>
+<a class="brand" href="about.html" aria-label="Nebulatic Formula (ELPIS mix) 作品情報"><svg aria-hidden="true"><use href="#wings"/></svg><div>Nebulatic Formula<small>ELPIS MIX</small></div><span>公式設定集</span></a>
+<nav aria-label="公式設定集">
+<a id="viewer" href="index.html">3Dビューア</a>
+<a id="scenes" href="scenes.html" aria-current="page">シーン集</a>
+<a id="library" href="index.html?library=1">設定資料</a>
+<a id="about" href="about.html">作品情報</a>
+</nav>
+<span class="artist">kanachi</span>
+</header>
+<div class="collection">
+<div class="reel" aria-label="シーン一覧"></div>
+<div class="spread">
+<section>
+<div class="frame" aria-label="左右にドラッグして時間を移動">
+<video muted playsinline preload="auto" disablepictureinpicture></video>
+<div class="stamp"><span></span>　/　24 FPS</div>
+<output hidden>動画を読み込めません。静止画を表示中です。</output>
+</div>
+<div class="transport">
+<button id="toggle" title="再生・一時停止" aria-label="再生"><svg><use href="#play"/></svg></button>
+<button id="before" aria-label="1コマ戻る" title="1コマ戻る"><svg><use href="#next"/></svg></button>
+<input type="range" min="0" max="47" value="0" aria-label="表示フレーム">
+<button id="after" aria-label="1コマ進む" title="1コマ進む"><svg><use href="#next"/></svg></button>
+<button id="rate" aria-label="再生速度を変更">1×</button>
+<button id="large" title="映像を拡大" aria-label="映像を拡大"><svg><use href="#expand"/></svg></button>
+</div>
+<div class="under"><button id="all" aria-pressed="false"><svg><use href="#play"/></svg><span>全部再生</span></button><div class="markers"></div></div>
+<div class="guide">映像を左右にドラッグして往復　<span>← → でコマ送り　／　スペースで再生・停止</span></div>
+</section>
+<aside aria-live="polite"></aside>
+</div></div>
+<script src="scenes.js"></script></body></html>

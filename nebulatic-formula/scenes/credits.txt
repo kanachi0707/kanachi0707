@@ -1,0 +1,42 @@
+PLANETARY IMAGERY & TEXTURES
+
+Jupiter — The Great Red Spot (PIA23606)
+Image data by NASA/JPL-Caltech/SwRI/MSSS
+Image processing by Kevin M. Gill, © CC BY
+Cropped, color graded and composited with a CG spacecraft and jet effects.
+https://science.nasa.gov/photojournal/the-great-red-spot/
+https://creativecommons.org/licenses/by/
+
+Mars — Global Texture
+Mars texture by Solar System Scope, licensed under CC BY 4.0
+Mapped onto a 3D sphere, relit and color graded for the transition from Mars to the Moon.
+https://www.solarsystemscope.com/textures/
+https://creativecommons.org/licenses/by/4.0/
+
+Mars — Surface Imagery
+Curiosity Mastcam images (PIA26551 and PIA26019)
+NASA/JPL-Caltech/MSSS
+Terrain from both images was combined with a CG sky, spacecraft and dust effects.
+https://science.nasa.gov/photojournal/curiosity-looks-downslope-from-the-sulfate-unit/
+https://science.nasa.gov/photojournal/curiosity-views-gediz-vallis-ridge/
+
+Moon — CGI Moon Kit
+NASA’s Scientific Visualization Studio / Ernie Wright
+LRO data from LROC WAC (Arizona State University) and LOLA
+Color and elevation maps were used to render the lunar surface.
+https://science.nasa.gov/svs/cgi-moon-kit/
+
+Earth — Surface, Clouds & City Lights
+Blue Marble Next Generation and The Blue Marble
+NASA Earth Observatory / Reto Stöckli
+https://science.nasa.gov/earth/earth-observatory/blue-marble-next-generation/base-topography/
+https://science.nasa.gov/earth/earth-observatory/the-blue-marble-true-color-global-imagery-at-1km-resolution/
+
+Black Marble — NASA Earth Observatory
+City lights were animated to spread outward from Tokyo.
+https://science.nasa.gov/earth/earth-observatory/earth-at-night/maps/
+
+Terrain — Rock Face 03 and Aerial Grass Rock
+Poly Haven (CC0)
+https://polyhaven.com/a/rock_face_03
+https://polyhaven.com/a/aerial_grass_rock

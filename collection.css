@@ -88,6 +88,8 @@
 .collection-page .essay-card--media { display:block; }
 .collection-page .essay-visual { aspect-ratio:4/3; }
 .collection-page .essay-ogp { width:100%; height:100%; object-fit:cover; }
+.collection-page .latest-note { max-width:580px; margin:0 auto 48px; }
+.collection-page .latest-note .essay-visual { aspect-ratio:1.91/1; }
 .collection-page .text-link { color:var(--ink); font-size:11px; font-weight:400; }
 .collection-page .text-link--section { display:table; margin:30px auto 0; }
 .collection-page .contact-section { width:100%; margin:110px 0 0; padding:75px 24px; text-align:center; border:0; border-top:1px solid var(--line); background:none; }
