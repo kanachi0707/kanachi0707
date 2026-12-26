@@ -49,19 +49,10 @@
 .collection-page .works-showcase { display:block; border:0; }
 .collection-page .works-index { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:45px 20px; }
 .collection-page .work-entry { display:flex; flex-direction:column; border:0; background:none; }
-.collection-page .work-mobile-visual { display:block; order:-1; width:100%; aspect-ratio:4/3; border:0; padding:0; overflow:hidden; background:#eee8e0; }
-.collection-page .work-mobile-visual img { width:100%; height:100%; object-fit:cover; transition:transform .65s ease; }
-.collection-page .work-mobile-visual:hover img { transform:scale(1.035); }
-.collection-page [data-url="./flying-mitchie/"] .work-mobile-visual {
-  position:relative;
-  background:linear-gradient(#9ed7fb,#65d5df);
-}
-.collection-page [data-url="./flying-mitchie/"] .work-mobile-visual img {
-  display:block;
-  object-fit:contain;
-  transform:none;
-}
-.work-dialog-image[src$="flying-mitchie/cover.webp"] { aspect-ratio:auto; }
+.collection-page .work-mobile-visual { display:block; order:-1; width:100%; aspect-ratio:1200/630; border:0; padding:0; overflow:hidden; background:transparent; }
+.collection-page .work-mobile-visual img { display:block; width:100%; height:auto; transition:filter .25s ease; }
+.collection-page .work-mobile-visual:hover img { filter:brightness(.95); }
+.collection-page .work-dialog-image { aspect-ratio:auto; }
 .collection-page .work-mobile-plus { display:none; }
 .collection-page .work-index-button { display:flex; justify-content:center; padding:17px 3px 0; background:none; border:0; text-align:center; color:var(--ink); }
 .collection-page .work-number,.collection-page .work-index-arrow { display:none; }
