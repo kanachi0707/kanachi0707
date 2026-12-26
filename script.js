@@ -52,6 +52,7 @@ if (workEntries.length && workPreview && workDialog) {
 
   const getWorkData = (entry) => ({
     url: entry.dataset.url,
+    linkLabel: entry.dataset.linkLabel || "アプリを開く ↗",
     title: entry.dataset.title,
     meta: entry.dataset.meta,
     description: entry.dataset.description,
@@ -86,6 +87,7 @@ if (workEntries.length && workPreview && workDialog) {
       previewTitle.textContent = data.title;
       previewDescription.textContent = data.description;
       previewLink.href = data.url;
+      previewLink.textContent = data.linkLabel;
       renderTags(previewTags, data.tags);
       workPreview.classList.remove("is-changing");
     }, 110);
@@ -99,6 +101,7 @@ if (workEntries.length && workPreview && workDialog) {
     dialogTitle.textContent = data.title;
     dialogDescription.textContent = data.description;
     dialogLink.href = data.url;
+    dialogLink.textContent = data.linkLabel;
     renderTags(dialogTags, data.tags);
 
     if (typeof workDialog.showModal === "function") workDialog.showModal();

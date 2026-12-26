@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>みっちーのあつめてダイブ｜遊び方・攻略法・設定資料集</title>
+<meta name="description" content="ペンギンを集めて南極の海へ！ みっちーのあつめてダイブの遊び方、全10ステージの攻略マップ、原画と仲間の設定資料集。">
+<link rel="canonical" href="https://www.kanachi.art/dive/">
+<meta property="og:title" content="みっちーのあつめてダイブ｜遊び方・攻略法・設定資料集">
+<meta property="og:type" content="website">
+<meta property="og:description" content="全10ステージの攻略マップを広げよう。みっちーの原画やこみっちーのおしゃれも見られるよ。">
+<meta property="og:url" content="https://www.kanachi.art/dive/">
+<meta property="og:image" content="https://www.kanachi.art/dive/image/OGP.jpg">
+<meta property="og:image:alt" content="みっちーと南極の仲間が海へダイブ">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="みっちーのあつめてダイブ｜遊び方・攻略法・設定資料集">
+<meta name="twitter:description" content="遊び方と全10ステージの攻略マップ、仲間の設定資料を紹介。">
+<meta name="twitter:image" content="https://www.kanachi.art/dive/image/OGP.jpg">
+<link rel="apple-touch-icon" href="./image/apple-touch-icon.png">
+<meta name="theme-color" content="#f4fcff">
+<link rel="icon" href="./micchi.svg">
+<link rel="stylesheet" href="site.css">
+</head>
+<body id="top">
+<div hidden>
+ <img id="mitchie" src="./image/01_mitchie.png" alt="">
+ <img id="komitchie-a" src="./image/02_komitchie.png" alt="">
+ <img id="komitchie-b" src="./image/03_komitchie.png" alt="">
+</div>
+<svg aria-hidden="true" width="0" height="0" class="symbols"><defs>
+ <symbol id="play" viewBox="0 0 24 24"><path d="M5 4Q5 1 8 2.5L21 10Q24 12 21 14L8 21.5Q5 23 5 20Z" fill="currentColor" stroke="none"/></symbol>
+ <symbol id="pad" viewBox="0 0 24 24"><path d="M8 6h8q4 0 5 5l1 6q-1 5-6-1H8q-5 6-6 1l1-6q1-5 5-5Z M6 11h4m-2-2v4M15 12h.1M18 10h.1"/></symbol>
+ <symbol id="flag" viewBox="0 0 24 24"><path d="M5 21V3m0 1c6-5 9 4 16-1v11c-7 5-10-4-16 1"/></symbol>
+ <symbol id="book" viewBox="0 0 24 24"><path d="M12 6Q8 3 2 5V19Q8 17 12 20Q16 17 22 19V5Q16 3 12 6V20"/></symbol>
+ <symbol id="lens" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6M7 10h6m-3-3v6"/></symbol>
+ <symbol id="chevron" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+ <symbol id="wave" viewBox="0 0 1440 64" preserveAspectRatio="none"><path fill="currentColor" stroke="none" d="M0 22Q130 67 278 30T580 33T893 31T1170 32T1440 20V64H0Z"/></symbol>
+</defs></svg>
+<header><div class="bar">
+ <a class="brand" href="#top"><canvas id="mini" width="124" height="112" aria-hidden="true"></canvas><span>みっちーの<span>あつめてダイブ</span></span></a>
+ <nav aria-label="ページ内メニュー"><a href="#how"><svg><use href="#pad"/></svg>遊び方</a><a href="#tips"><svg><use href="#flag"/></svg>攻略法</a><a href="#archive"><svg><use href="#book"/></svg>設定資料集</a></nav>
+ <a class="launch" href="https://dive.kanachi.art/"><svg><use href="#play"/></svg>ゲームで遊ぶ</a>
+</div></header>
+<main>
+ <section class="hero" aria-labelledby="title">
+  <canvas id="world" aria-hidden="true"></canvas>
+  <div class="welcome">
+   <h1 id="title" aria-label="みっちーのあつめてダイブ"><canvas id="logo" width="1900" height="570">みっちーのあつめてダイブ</canvas></h1>
+   <p>なかまをあつめて、みんなでダイブ！</p>
+   <a class="start" href="https://dive.kanachi.art/"><svg><use href="#play"/></svg>ゲームで遊ぶ</a>
+  </div>
+  <svg class="wave" preserveAspectRatio="none" viewBox="0 0 1440 64" aria-hidden="true"><use href="#wave"/></svg>
+ </section>
+ <section class="wrap section" id="how">
+  <div class="title"><small lang="en">HOW TO PLAY</small><h2>遊び方</h2></div>
+  <p class="lead">全10ステージ版の先行ガイドです。<br>現在は最初の雪原で遊べます。</p>
+  <div class="steps">
+   <article><canvas id="join" width="780" height="460" aria-label="みっちーが近づくと仲間の頭にハートが浮かぶ"></canvas><h3><b>1</b>近づいて、なかまに</h3><p>ハートが出たら、ついてくるよ。</p></article>
+   <article><canvas id="call" width="780" height="460" aria-label="笛の音に集まるペンギンたち"></canvas><h3><b>2</b>笛でぎゅっと集合</h3><p>はぐれないように、ゆっくり歩こう。</p></article>
+   <article><canvas id="jump" width="780" height="460" aria-label="赤い旗から海へ飛び込むみっちーたち"></canvas><h3><b>3</b>せーので、ダイブ！</h3><p>右の赤い旗で、1羽以上と飛び込めばクリア！</p></article>
+  </div>
+  <p class="flag-help">全10ステージで「旗で待機」が使えるよ。<br>残りの子を迎えに行って、待っていた子も一緒にダイブ！</p>
+  <div class="controls">
+   <h3>操作方法</h3>
+   <div class="switch" id="devices" role="group" aria-label="操作する機器"><button>スマホ</button><button>キーボード</button><button>ゲームパッド</button></div>
+   <dl id="keys"></dl><p id="pad-note" hidden>決定は下のボタン、戻るのは右のボタン。標準配置では、決定はSwitchのB、XboxのA、PSの×です。</p>
+   <details><summary>「集合」とマップの左右を入れ替えるには？</summary>
+    <p>タイトルやステージマップでは右上の歯車、プレイ中は「ひとやすみ」の「設定」を開こう。</p>
+    <p>「集合とマップの配置」で「集合｜マップ」を選ぶと、左手で笛を吹けるよ。元に戻すときは「マップ｜集合」を選んでね。選んだ配置は次に遊ぶときもそのままだよ。</p>
+   </details>
+   <details><summary>New!のマークは何？</summary>
+    <p>新しい仲間のしるしだよ。</p>
+   </details>
+   <details><summary>BGMと効果音の音量を変えるには？</summary>
+    <p>タイトルとステージマップでは右上の歯車、プレイ中は「ひとやすみ」から「設定」を開こう。BGMとSE（効果音）は別々にオン・オフと音量の調整ができるよ。100%が最初の音量です。</p>
+    <p>「試聴」で音を確かめよう。プレイ中は流れているBGMの音量をそのまま調整できるよ。右上のスピーカーでまとめて消音しても、個別の設定は残ります。</p>
+   </details>
+   <details><summary>ヘッドホンで音を聴くには？</summary>
+    <p>右上の音声をオンにして、「あそびかた」か一時停止の画面を開こう。「ヘッドホンを選ぶ」があれば、使いたい機器を選んでね。選択中に機器の変更を検知したり、別のタブに移ったりすると音がオフになるよ。</p>
+    <p>機器を選べない端末では本体の設定に従うため、消音中はヘッドホンでも聞こえないことがあります。外す前にはゲーム内の音をオフにしてね。</p>
+   </details>
+  </div>
+ </section>
+ <section class="section ice" id="tips"><div class="wrap">
+  <div class="title"><small lang="en">STAGE GUIDE</small><h2>攻略法</h2></div>
+  <p class="lead">迷ったら、3秒ひとやすみ。次の目的地へ足跡が続くよ。</p>
+  <div id="route" role="group" aria-label="ステージ選択"></div>
+  <div class="atlas">
+   <button class="map" aria-label="選んだステージの地図を拡大">
+    <img src="./image/guide-map-1.webp" width="1680" height="888" loading="lazy" alt="">
+    <img src="./image/guide-map-2.webp" width="1680" height="888" loading="lazy" alt="" hidden>
+    <img src="./image/guide-map-3.webp" width="1680" height="888" loading="lazy" alt="" hidden>
+    <img src="./image/guide-map-4.webp" width="1680" height="888" loading="lazy" alt="" hidden>
+    <img src="./image/guide-map-5.webp" width="1680" height="888" loading="lazy" alt="" hidden>
+    <img src="./image/guide-map-6.webp" width="1680" height="888" loading="lazy" alt="" hidden>
+    <img src="./image/guide-map-7.webp" width="1680" height="888" loading="lazy" alt="" hidden>
+    <img src="./image/guide-map-8.webp" width="1680" height="888" loading="lazy" alt="" hidden>
+    <img src="./image/guide-map-9.webp" width="1680" height="888" loading="lazy" alt="" hidden>
+    <img src="./image/guide-map-10.webp" width="1680" height="888" loading="lazy" alt="" hidden>
+    <span><svg><use href="#lens"/></svg>拡大</span>
+   </button>
+   <article aria-live="polite">
+    <small id="number"></small><h3 id="stage"></h3><p id="numbers"></p>
+    <h4 id="advice"></h4><p id="strategy"></p>
+    <div class="pager"><button id="prev"><svg><use href="#chevron"/></svg>前のステージ</button><button id="next">次のステージ<svg><use href="#chevron"/></svg></button></div>
+   </article>
+  </div>
+  <div class="missions">
+   <div><h3>星を集めよう</h3><p>達成したミッション1つにつき<strong>＋100 pt</strong>。3つで最大300 pt！</p></div>
+   <ul><li>3秒止まって決めポーズ</li><li>ステージの全員とダイブ</li><li>はぐれた仲間が5羽以内</li></ul>
+  </div>
+  <details><summary>プレイ記録はどこで見られる？</summary><p>ステージマップの下の「記録を見る」を押して、左右の矢印でステージを選ぼう。新しい星を取ったとき、ベストスコアや一緒にダイブした最多羽数を更新したときに、日時と結果が残るよ。</p><p>記録は今使っているブラウザに保存されるよ。以前の得点と星はそのまま。日時と羽数はこの機能が加わってからの記録だよ。</p></details>
+  <details><summary>ハイスコアを目指すには？</summary><p>一緒に飛び込んだ仲間の点数と、今回のミッションボーナスがスコアになるよ。星は何回かに分けて集めても大丈夫。同じ子が何度はぐれても1羽と数えるよ。</p><p>全ステージの合計は、各面のベストを足したもの。再挑戦で点数が下がっても記録はそのまま。最後の雪原では仲間100羽で3,000 pt、星3つで合計3,300 ptを目指そう！</p></details>
+ </div></section>
+ <section class="wrap section" id="archive">
+  <div class="title"><small lang="en">CHARACTER FILES</small><h2>設定資料集</h2></div>
+  <p class="lead">気になる子を選んで、姿や動きを見比べよう。</p>
+  <div id="cast" role="group" aria-label="キャラクターを選択"></div>
+  <div class="profile">
+   <div class="paper"><canvas id="portrait" width="940" height="680"></canvas></div>
+   <article>
+    <div aria-live="polite"><small id="file-no"></small><h3 id="name"></h3><p id="bio"></p></div>
+    <div id="palette" aria-label="キャラクターの色見本"></div>
+    <div id="poses" class="switch" role="group" aria-label="ポーズを選択"><button>立ち姿</button><button>歩く</button><button>ダイブ</button><button>原画</button></div>
+   </article>
+  </div>
+  <div class="closet"><h3>こみっちーのおしゃれ帳</h3><p>青紫とピンクでおそろいのアクセサリー。気になるペアを選んでみよう。</p>
+   <div id="pairs" role="group" aria-label="アクセサリーのペア"></div>
+   <div id="notes" aria-live="polite"></div>
+  </div>
+ </section>
+ <section class="night">
+  <canvas id="sky" width="1920" height="540" aria-hidden="true"></canvas>
+  <div><p>「あれ？　今、足跡がひとつ多かったような……」</p>
+  <a class="start" href="https://dive.kanachi.art/"><svg><use href="#play"/></svg>ゲームで遊ぶ</a></div>
+ </section>
+</main>
+<footer class="page-footer">
+ <p><a href="../#works">kanachi Portfolio に戻る</a></p>
+ <p>©再生の道／みっちー&こみっちー</p>
+ <p>非公式／Created with AI</p>
+ <p>Created by <a href="https://x.com/kanachi0707" target="_blank" rel="noreferrer">@kanachi0707</a></p>
+</footer>
+<dialog id="zoom" aria-labelledby="map-title"><div><strong id="map-title"></strong><button>閉じる ×</button></div><div class="map-scroll"><img alt=""></div></dialog>
+<script src="./art.js"></script>
+<script src="./models.js"></script>
+<script src="./accessories.js"></script>
+<script src="./dive.js"></script>
+<script src="./landscape.js"></script>
+<script src="./stage-data.js"></script>
+<script src="./control-guide.js"></script>
+<script src="site.js"></script>
+</body>
+</html>

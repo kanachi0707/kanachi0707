@@ -33,7 +33,7 @@ jobs:
         run: |
           mkdir _site
           cp *.html *.css *.js *.json CNAME site.webmanifest _site/
-          cp -r image rebirthday_records nebulatic-formula _site/
+          cp -r image rebirthday_records nebulatic-formula dive _site/
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
