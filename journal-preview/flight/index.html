@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#040914">
+<meta name="robots" content="noindex">
+<title>Orbit — kanachi</title>
+<link rel="icon" href="../../image/fabicon.jpg">
+<link rel="stylesheet" href="../../design-system.css">
+<link rel="stylesheet" href="flight.css">
+<link rel="stylesheet" href="moon-rail.css">
+<script defer src="moon-rail.js"></script>
+<script defer src="../../lyrics/three.min.js"></script>
+<script defer src="vendor/gsap.min.js"></script>
+<script defer src="vendor/ScrollTrigger.min.js"></script>
+<script defer src="vendor/lenis.min.js"></script>
+<script defer src="halo-model.js"></script>
+<script defer src="luminous.js"></script>
+<script defer src="sky.js"></script>
+<script defer src="flight.js"></script>
+</head>
+<body>
+<canvas aria-hidden="true"></canvas>
+<header>
+ <a class="brand" href="../../index.html" aria-label="kanachi ホーム">kanachi</a>
+ <a class="label" href="../../rebirthday_records/">ReBirthday Records <span>↗</span></a>
+ <button id="menu" aria-label="目次を開く" aria-haspopup="dialog">Index <i></i></button>
+</header>
+<main>
+ <section id="orbit" style="--world:url(../worlds/4.jpg)">
+  <div class="copy">
+   <div class="kicker">Saphir System</div>
+   <h1>Orbit<svg viewBox="0 0 40 56" aria-hidden="true"><path d="M20 0Q21 27 40 28Q21 29 20 56Q19 29 0 28Q19 27 20 0Z"/></svg></h1>
+   <p lang="en">The Art of Being Human.</p>
+  </div>
+  <a class="beacon" href="#music" aria-label="Halo 音楽へ">Halo</a>
+ </section>
+ <section id="music" style="--world:url(../worlds/4.jpg)">
+  <div class="copy">
+   <div class="kicker">Halo</div>
+   <h2>Music</h2>
+   <a class="feature" href="https://open.spotify.com/intl-ja/album/1Qtj2hl1ewycludgpb0beE">
+    <img src="../../image/luminous-jacket.png" alt=""><span><small>EP　 /　 Spotify</small>Luminous</span>
+   </a>
+   <div class="music-links"><a class="more" href="../system.html#Halo">音楽の星図へ</a>
+    <button class="more" id="moon-list" aria-haspopup="dialog">6つの衛星</button>
+   </div>
+  </div>
+  <nav class="moons" aria-label="Halo の衛星">
+   <a href="../system.html#Rin">Rin<small>Album</small></a>
+   <a href="../system.html#Niva">Niva<small>EP</small></a>
+   <a href="../system.html#Mira">Mira<small>Music Video</small></a>
+   <a href="../system.html#LyricVideo">Shion<small>Lyric Video</small></a>
+   <a href="../system.html#Live">Flare<small>Live</small></a>
+   <a href="../system.html#BGM">Laguna<small>BGM</small></a>
+  </nav>
+ </section>
+ <section id="lyrics" style="--world:url(../worlds/1.jpg)">
+  <div class="copy">
+   <div class="kicker">Igna</div>
+   <h2>Lyrics</h2>
+   <a class="feature" href="../../lyrics/index.html#ride-ride-ride">
+    <img src="../../image/dreamin-glory-jacket.png" alt=""><span><small>Dreamin’ Glory　 /　 歌詞・対訳</small>Ride Ride Ride</span>
+   </a>
+   <a class="more" href="../system.html#Igna">歌詞の星図へ</a>
+  </div>
+ </section>
+ <section id="journal" style="--world:url(../worlds/2.jpg)">
+  <div class="copy">
+   <div class="kicker">Veil</div>
+   <h2>Journal</h2>
+   <a class="feature" href="https://note.com/kanach/n/n2f4f0486bec9">
+    <span><small>note　 /　 エッセイ</small>これが最後の言葉だったとしたら</span>
+   </a>
+   <a class="more" href="../system.html#Veil">記事の星図へ</a>
+  </div>
+ </section>
+ <section id="apps" style="--world:url(../worlds/3.jpg)">
+  <div class="copy">
+   <div class="kicker">Orbis</div>
+   <h2>Web Apps</h2>
+   <a class="feature" href="../../flying-mitchie/">
+    <img class="wide" src="../../flying-mitchie/cover.webp" alt=""><span><small>Game　 /　 3D</small>フライングみっちー</span>
+   </a>
+   <a class="more" href="../system.html#Orbis">アプリの星図へ</a>
+  </div>
+ </section>
+ <section id="films" style="--world:url(../worlds/5.jpg)">
+  <div class="copy">
+   <div class="kicker">Neve</div>
+   <h2>Films</h2>
+   <a class="feature" href="https://www.youtube.com/watch?v=J1ZR496Zzzc">
+    <span><small>Behind the Scenes　 /　 YouTube</small>再生の道</span>
+   </a>
+   <a class="more" href="../system.html#Neve">映像の星図へ</a>
+  </div>
+ </section>
+</main>
+<footer>
+ <a id="next" href="#music"><span aria-hidden="true">↓</span><b>Scroll</b></a>
+ <nav aria-label="章の移動">
+  <span id="num">01</span>
+  <div id="rail">
+   <a href="#orbit" aria-label="Orbit"></a><a href="#music" aria-label="Music"></a><a href="#lyrics" aria-label="Lyrics"></a><a href="#journal" aria-label="Journal"></a><a href="#apps" aria-label="Web Apps"></a><a href="#films" aria-label="Films"></a>
+  </div>
+  <span>06</span>
+  <div class="moon-rail" role="group" aria-label="Halo の衛星" hidden></div>
+ </nav>
+ <button id="pause" hidden aria-label="自動モーションを停止"><i></i></button>
+</footer>
+<dialog aria-labelledby="index-title" data-lenis-prevent>
+ <div class="top"><h2 id="index-title">Index</h2><form method="dialog"><button aria-label="閉じる">×</button></form></div>
+ <nav aria-label="目次"></nav>
+ <div class="extra"><a href="../system.html#Orbit">星図を開く ↗</a><a href="../../index.html#profile">Profile ↗</a><a href="../../rebirthday_records/">ReBirthday Records ↗</a></div>
+</dialog>
+<dialog id="moon-index" aria-labelledby="moon-title" data-lenis-prevent>
+ <div class="top"><h2 id="moon-title">Halo</h2><form method="dialog"><button aria-label="閉じる">×</button></form></div>
+ <nav aria-label="6つの衛星"></nav>
+</dialog>
+</body></html>

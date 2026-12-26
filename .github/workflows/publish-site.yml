@@ -34,6 +34,10 @@ jobs:
           mkdir _site
           cp *.html *.css *.js *.json CNAME site.webmanifest _site/
           cp -r image rebirthday_records nebulatic-formula dive flying-mitchie _site/
+          mkdir -p _site/journal-preview/flight
+          cp -r lyrics _site/
+          cp -r journal-preview/{system.html,system.js,system.css,saphir.png,worlds} _site/journal-preview/
+          cp -r journal-preview/flight/{index.html,*.css,*.js,vendor} _site/journal-preview/flight/
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site

@@ -1,0 +1,24 @@
+.moon-rail:not([hidden]){
+ display:flex;pointer-events:auto;position:absolute;bottom:44px;left:50%;transform:translateX(-50%);
+ gap:0;margin:0;flex-wrap:nowrap;align-items:center;
+}
+.moon-rail[hidden]{display:none}
+.moon-rail a{
+ display:flex;position:relative;flex-direction:column;justify-content:center;align-items:center;
+ width:clamp(44px,4.5vw,84px);height:44px;gap:8px;letter-spacing:.025em;text-transform:none;
+ color:#d0ddec;font:11px/1 system-ui,sans-serif;text-shadow:0 1px 6px #010312;
+}
+.moon-rail a:before{
+ content:"";width:6px;height:6px;border-radius:50%;background:var(--moon,#c8d0da);
+ box-shadow:0 0 8px var(--moon,#fff4dc)
+}
+.moon-rail a:nth-child(2){--moon:#8ddbf8}
+.moon-rail a:nth-child(3){--moon:#8babff}
+.moon-rail a:nth-child(4){--moon:#ceb5ff}
+.moon-rail a:nth-child(5){--moon:#ff9a50}
+.moon-rail a:nth-child(6){--moon:#54ddc5}
+.moon-rail a:is(:hover,:focus-visible,[aria-current]){color:#fff}
+.moon-rail a:is(:hover,:focus-visible,[aria-current]):before{outline:1px solid var(--moon,#fff4dc);outline-offset:4px}
+@media(max-width:760px),(max-aspect-ratio:1/1){
+ .moon-rail a{width:clamp(44px,calc((100vw - 156px)/6),48px)}
+}
